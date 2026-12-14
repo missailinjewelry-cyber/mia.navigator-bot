@@ -62,7 +62,7 @@ def parse_verdict(text):
         if s.startswith("ВЕРДИКТ"):
             if "НЕ ВХІД" in s or "ЧЕКАЄМО" in s:
                 return "WAIT"
-            if "ВГОРУ" in s:
+            if "ВГОР" in s:
                 return "UP"
             if "ВНИЗ" in s:
                 return "DOWN"
